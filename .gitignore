@@ -1,0 +1,24 @@
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+venu/
+env/
+
+# Environment variables
+.env
+
+# VS Code settings
+.vscode/
+
+# SQLite database
+instance/*.db
+instance/*.sqlite
+instance/*.sqlite3
+
+# Generated exports
+exports/*
+!exports/.gitkeep
